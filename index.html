@@ -71,7 +71,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
   <div>
     <div class="status"><b></b>Stage en cybersécurité · disponible dès début juillet 2027</div>
     <h1>Je construis des systèmes, et j'apprends à les <em>défendre</em>.</h1>
-    <p class="lede">Étudiant en 4ᵉ année d'Ingénierie Informatique et Réseaux à l'EMSI Rabat. Linux, réseaux, conteneurs, IA appliquée : je veux mettre tout ça au service de la sécurité des infrastructures.</p>
+    <p class="lede">Étudiant en 4ᵉ année d'Ingénierie Informatique et Réseaux, spécialisation Cybersécurité, à l'EMSI Rabat. Linux, réseaux, conteneurs, IA appliquée : je veux mettre tout ça au service de la sécurité des infrastructures.</p>
     <div class="btns">
       <a class="btn primary" href="#contact">Discutons d'un stage</a>
       <a class="btn" href="https://github.com/WunderPrime" target="_blank" rel="noopener">GitHub ↗</a>
@@ -182,13 +182,14 @@ a.cert{text-decoration:none;color:inherit;transition:border-color .15s,transform
     <div>
     <h3 class="sub">Expérience informatique</h3>
     <ol class="tl">
+      <li><span class="when">Déc. 2026</span><h3>Projets personnels · BadFlix et Smartroom</h3><p>Plateforme multimédia auto-hébergée (plus de 15 services Docker, accès distant sécurisé) et domotique pilotée par Siri via SSH.</p></li>
       <li><span class="when">Juil. — août 2026</span><h3>Stagiaire IA agentique · ORSYS Communication</h3><p>Conception d'un agent qui traduit le langage naturel en SQL sécurisé (Flask, Spring Boot, Mistral AI, RAG, PostgreSQL, Docker). Note de 20/20 et meilleure contribution individuelle de la promotion de stagiaires.</p></li>
       <li><span class="when">2026</span><h3>PFA · EthicalEdu</h3><p>Plateforme de détection de plagiat en Django, déployée avec Docker. Encadrée par Pr. Dr. Asma Ouarhim.</p></li>
-      <li><span class="when">2025</span><h3>Projet personnel · WunderShop</h3><p>Conception et mise en ligne d'un site e-commerce de produits digitaux (jeux vidéo, cartes cadeaux) : interface d'achat, gestion des produits, des commandes et de l'expérience client.</p></li>
+      <li><span class="when">2025</span><h3>Projet personnel · WunderShop</h3><p>Conception et mise en ligne d'un site e-commerce de produits digitaux (jeux vidéo, cartes cadeaux) : interface d'achat, gestion des produits, des commandes et de l'expérience client. <a href="https://wundershop.netlify.app" target="_blank" rel="noopener">wundershop.netlify.app ↗</a></p></li>
     </ol>
     <h3 class="sub" style="margin-top:12px">Formation</h3>
     <ol class="tl">
-      <li><span class="when">2023 — aujourd'hui</span><h3>Cycle ingénieur IIR · EMSI Rabat Agdal 2</h3><p>Ingénierie Informatique et Réseaux, actuellement en 4ᵉ année. Cours : Administration UNIX (RHEL 9), Virtualisation &amp; Cloud, Administration Oracle, NoSQL, .NET, Développement mobile.</p></li>
+      <li><span class="when">2023 — aujourd'hui</span><h3>Cycle ingénieur IIR · EMSI Rabat Agdal 2</h3><p>Ingénierie Informatique et Réseaux, spécialisation Cybersécurité, actuellement en 4ᵉ année. Cours : Administration UNIX (RHEL 9), Virtualisation &amp; Cloud, Administration Oracle, NoSQL, .NET, Développement mobile.</p></li>
       <li><span class="when">2025</span><h3>Workshops · Club EMSI Nexus AI</h3><p>Machine Learning, Introduction to Git and GitHub, Data structures and algorithms, How ChatGPT understands you, Your first step into AI.</p></li>
       <li><span class="when">2023</span><h3>Baccalauréat Sciences Physiques</h3><p>Al Massar Al Maarifie, Harhoura</p></li>
     </ol>
@@ -264,11 +265,12 @@ document.getElementById('skills').innerHTML=skills.map(s=>`<article class="card"
 
 const projects=[
   {t:'Agent Assurance',m:'Stage ORSYS · 2026 · Python/Flask, Spring Boot, Mistral AI, RAG/ChromaDB, PostgreSQL, Docker',b:'20/20 · meilleure contribution individuelle',d:"Agent IA qui transforme une question en langage naturel en requête SQL sur une base PostgreSQL. Construit en trois phases et entièrement conteneurisé.",s:"Générer du SQL <em>sécurisé</em> à partir d'une entrée libre : le cœur du sujet, c'est de contrôler ce que l'IA a le droit d'exécuter. J'ai aussi résolu les problèmes d'intégration réseau entre conteneurs (Ollama, CORS, services).",u:'https://github.com/WunderPrime/ChatBOT-ORSYS'},
+  {t:'BadFlix',m:'Projet personnel · déc. 2026 · Windows, Docker, Tailscale, Caddy, OpenID Connect, Jellyfin, Nextcloud, Python, API Claude, Claude Code (aide au code)',d:"Plateforme multimédia auto-hébergée sur une Surface et ouverte à des invités à distance : plus de 15 services Docker, dont Jellyfin (streaming) et Nextcloud (fichiers), et un assistant Telegram. J'ai aussi testé la plateforme et accompagné les utilisateurs avec un guide FR/EN.",s:"Accès distant par réseau privé Tailscale, HTTPS, reverse proxy Caddy et connexion unique (SSO). L'assistant n'accepte que les utilisateurs autorisés, avec une limite de questions par jour et un contrôle du coût."},
+  {t:'Smartroom',m:'Projet personnel · déc. 2026 · SSH, PowerShell, Wake on LAN, Tailscale, Raccourcis Siri',d:"Domotique et accès distant : piloter un PC, une PS5 et une télé avec Siri, via un relais SSH installé sur une Surface.",s:"Clés SSH, VPN Tailscale et contrôle avant chaque arrêt : on ne pilote pas une machine à distance sans en protéger l'accès."},
   {t:'Réseau client/serveur virtualisé',m:'EMSI · Virtualisation & Cloud · 2026',d:"Deux machines virtuelles — un serveur web et un client — reliées sur un réseau interne isolé.",s:"Isolation réseau, segmentation, exposition minimale d'un service : les bases d'une infra qu'on peut défendre."},
   {t:'Détection de fausses annonces',m:'EMSI · NoSQL · 2026 · MongoDB + Neo4j · en binôme',d:"Détection d'annonces frauduleuses en combinant une base documentaire et une base graphe pour faire ressortir les liens suspects.",s:"La détection de fraude, c'est de l'analyse de signaux faibles : la même logique que la détection d'intrusion."},
   {t:'EthicalEdu',m:'PFA EMSI · 2026 · Django, Bootstrap, Docker',d:"Plateforme de détection de plagiat avec scores de similarité (Jaccard, cosinus), modélisation UML et déploiement Docker.",s:"Intégrité des données et confiance : vérifier qu'un contenu est bien ce qu'il prétend être."},
-  {t:'WunderShop',m:'Projet personnel · 2025 · site e-commerce',d:"Boutique en ligne de produits digitaux (jeux vidéo, cartes cadeaux) que j'ai conçue et mise en ligne moi-même : catalogue, commandes, parcours d'achat.",s:"Un site marchand que j’ai exposé sur Internet, avec des comptes et des commandes clients : ma première vraie surface d'attaque à moi."},
-  {t:'Smart Room',m:'2026 · Flutter/Riverpod, FastAPI, Clean Architecture',d:"Application IoT pour piloter une pièce connectée, avec un back-end FastAPI.",s:"L'IoT est l'une des surfaces d'attaque qui grandit le plus vite : je sais comment ces systèmes sont branchés."}
+  {t:'WunderShop',m:'Projet personnel · 2025 · site e-commerce',d:"Boutique en ligne de produits digitaux (jeux vidéo, cartes cadeaux) que j'ai conçue et mise en ligne moi-même : catalogue, commandes, parcours d'achat.",s:"Un site marchand exposé sur Internet, avec un catalogue et des commandes clients : ma première vraie surface d'attaque à moi.",u:'https://wundershop.netlify.app',ul:'Voir le site ↗'}
 ];
 document.getElementById('projects').innerHTML=projects.map(p=>`<article class="p"><div><h3 style="font-size:24px">${p.t}</h3><div class="meta">${p.m}</div>${p.b?`<span class="badge">${p.b}</span>`:''}</div><div><p style="margin:0">${p.d}</p><div class="sec"><b>Angle sécurité —</b> ${p.s}</div>${p.u?`<a class="more" href="${p.u}" target="_blank" rel="noopener">${p.ul||'Voir le code ↗'}</a>`:''}</div></article>`).join('');
 
